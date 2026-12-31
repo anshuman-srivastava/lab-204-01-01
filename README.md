@@ -2,6 +2,8 @@
 
 A static starting point for exploring Azure foundations, blob storage, App Service, and cost management. The guides link to Microsoft Learn for current instructions. They do not provision resources.
 
+**[Open the learning hub](https://anshuman-srivastava.github.io/lab-204-01-01/)**
+
 ## Run locally
 
 Open `index.html` in a modern browser or serve the repository root with any static web server. No Azure account is needed to read the guides. For existing PHP hosting, `index.php` redirects to the static page.

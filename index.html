@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A hands-on starting point for learning Azure.">
+  <title>Azure learning lab</title>
+  <link rel="stylesheet" href="guide.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <p class="eyebrow">AZURE LEARNING LAB</p>
+      <h1>Learn by building, one lab at a time.</h1>
+      <p class="intro">Explore core Azure concepts, try a few practical exercises, and keep an eye on cost along the way.</p>
+      <a class="button" href="#labs">Explore the labs</a>
+    </div>
+  </header>
+  <main class="container">
+    <aside class="notice" aria-labelledby="before-you-start">
+      <h2 id="before-you-start">Before you start</h2>
+      <p>These guides link to Microsoft Learn and do not create or change Azure resources themselves. Hands-on exercises may incur charges. Check pricing, permissions, and your subscription's policies before you begin.</p>
+      <p>Budgets provide alerts, not an automatic spending cap. When finished, review and remove only resources you created for a lab; deleting a resource group also deletes its contents.</p>
+    </aside>
+
+    <section id="labs" aria-labelledby="labs-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">CHOOSE YOUR NEXT STEP</p>
+          <h2 id="labs-title">Hands-on learning paths</h2>
+        </div>
+        <p>Each guide includes a goal, preparation, and a link to the current official instructions.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <span class="number">01</span>
+          <p class="tag">FOUNDATIONS</p>
+          <h3>Explore Azure basics</h3>
+          <p>Understand how Azure organizes services and resources before creating anything.</p>
+          <details>
+            <summary>Open the guide</summary>
+            <h4>Prepare</h4>
+            <p>A browser and a Microsoft Learn account are useful; check the learning path for any additional requirements.</p>
+            <h4>Try it</h4>
+            <ol>
+              <li>Work through the architecture and services learning path.</li>
+              <li>Identify the purpose of subscriptions, regions, and resource groups.</li>
+              <li>Sketch where a web app and its data would fit in that structure.</li>
+            </ol>
+            <a href="https://learn.microsoft.com/en-us/training/paths/azure-fundamentals-describe-azure-architecture-services/">Open the learning path</a>
+          </details>
+        </article>
+        <article class="card">
+          <span class="number">02</span>
+          <p class="tag">STORAGE</p>
+          <h3>Work with blob storage</h3>
+          <p>Practice creating a container and moving a sample file into and out of storage.</p>
+          <details>
+            <summary>Open the guide</summary>
+            <h4>Prepare</h4>
+            <p>You need an Azure subscription and permission to create and access a storage account. Use a non-sensitive sample file.</p>
+            <h4>Try it</h4>
+            <ol>
+              <li>Create a storage account using the official instructions.</li>
+              <li>Follow the blob quickstart to create a container and upload a file.</li>
+              <li>List and download the file, then review what you created for cleanup.</li>
+            </ol>
+            <a href="https://learn.microsoft.com/en-us/azure/storage/common/storage-account-create">Create a storage account</a><br>
+            <a href="https://learn.microsoft.com/en-us/azure/storage/blobs/storage-quickstart-blobs-portal">Open the blob quickstart</a>
+          </details>
+        </article>
+        <article class="card">
+          <span class="number">03</span>
+          <p class="tag">WEB APPS</p>
+          <h3>Deploy a PHP sample</h3>
+          <p>Follow a guided deployment and see how a web app runs in Azure App Service.</p>
+          <details>
+            <summary>Open the guide</summary>
+            <h4>Prepare</h4>
+            <p>Check the quickstart for its account, CLI, PHP, and Git prerequisites. The PHP quickstart uses App Service on Linux.</p>
+            <h4>Try it</h4>
+            <ol>
+              <li>Review the quickstart and the cost implications of its resources.</li>
+              <li>Deploy the sample by following the official steps.</li>
+              <li>Open the app, then follow the cleanup guidance when you are done.</li>
+            </ol>
+            <a href="https://learn.microsoft.com/en-us/azure/app-service/quickstart-php">Open the PHP quickstart</a>
+          </details>
+        </article>
+        <article class="card">
+          <span class="number">04</span>
+          <p class="tag">COST MANAGEMENT</p>
+          <h3>Set a budget alert</h3>
+          <p>Learn how to monitor spending while you experiment with cloud resources.</p>
+          <details>
+            <summary>Open the guide</summary>
+            <h4>Prepare</h4>
+            <p>Check the tutorial for supported scopes and the permissions needed to manage budgets.</p>
+            <h4>Try it</h4>
+            <ol>
+              <li>Review the costs and usage for your chosen scope.</li>
+              <li>Follow the tutorial to create a budget and configure an alert.</li>
+              <li>Check notifications and review spending regularly; the alert does not stop resources.</li>
+            </ol>
+            <a href="https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/tutorial-acm-create-budgets">Open the budget tutorial</a>
+          </details>
+        </article>
+      </div>
+    </section>
+
+    <section class="cleanup">
+      <h2>Finish with a cleanup review</h2>
+      <p>Use a dedicated resource group for experiments when appropriate. Before deleting anything, check that it contains only resources you intend to remove and that you have retained any data you need.</p>
+      <a href="https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/manage-resource-groups-portal">Learn about managing resource groups</a>
+    </section>
+  </main>
+  <footer class="container">Built for learning. Official instructions are maintained by Microsoft Learn.</footer>
+</body>
+</html>
